@@ -1,0 +1,23 @@
+/* Basic CSS Boilerplate */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff;
+  color: #333;
+  height :100%;
+  width: 100%;
+}
+
+h1{
+  text-align: center;
+  color: black;
+}
